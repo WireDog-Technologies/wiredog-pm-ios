@@ -1,0 +1,136 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<key>CFBundleDevelopmentRegion</key>
+	<string>$(DEVELOPMENT_LANGUAGE)</string>
+	<key>CFBundleDisplayName</key>
+	<string>$(WDPM_DISPLAY_NAME)</string>
+	<key>CFBundleExecutable</key>
+	<string>$(EXECUTABLE_NAME)</string>
+	<key>CFBundleIdentifier</key>
+	<string>$(PRODUCT_BUNDLE_IDENTIFIER)</string>
+	<key>CFBundleInfoDictionaryVersion</key>
+	<string>6.0</string>
+	<key>CFBundleName</key>
+	<string>$(PRODUCT_NAME)</string>
+	<key>CFBundlePackageType</key>
+	<string>APPL</string>
+	<key>CFBundleShortVersionString</key>
+	<string>$(MARKETING_VERSION)</string>
+	<key>CFBundleVersion</key>
+	<string>$(CURRENT_PROJECT_VERSION)</string>
+	<key>ITSAppUsesNonExemptEncryption</key>
+	<false/>
+	<key>LSRequiresIPhoneOS</key>
+	<true/>
+	<key>NSAppTransportSecurity</key>
+	<dict>
+		<key>NSAllowsLocalNetworking</key>
+		<true/>
+		<!-- The server's certificate must come from one of these authorities: the two the host issues from. Authorities
+		     and not the certificate itself, so renewals keep working. A host that is not listed here is not pinned.
+		     The same list is in every target that talks to the server. -->
+		<key>NSPinnedDomains</key>
+		<dict>
+			<key>wpmconnect.wiredogvpn.com</key>
+			<dict>
+				<key>NSPinnedCAIdentities</key>
+				<array>
+					<!-- GTS Root R1 -->
+					<dict><key>SPKI-SHA256-BASE64</key><string>hxqRlPTu1bMS/0DITB1SSu0vd4u/8l8TjPgfaAp63Gc=</string></dict>
+					<!-- GTS Root R2 -->
+					<dict><key>SPKI-SHA256-BASE64</key><string>Vfd95BwDeSQo+NUYxVEEIlvkOlWY2SalKK1lPhzOx78=</string></dict>
+					<!-- GTS Root R3 -->
+					<dict><key>SPKI-SHA256-BASE64</key><string>QXnt2YHvdHR3tJYmQIr0Paosp6t/nggsEGD4QJZ3Q0g=</string></dict>
+					<!-- GTS Root R4 -->
+					<dict><key>SPKI-SHA256-BASE64</key><string>mEflZT5enoR1FuXLgYYGqnVEoZvmf9c2bVBpiOjYQ0c=</string></dict>
+					<!-- ISRG Root X1 -->
+					<dict><key>SPKI-SHA256-BASE64</key><string>C5+lpZ7tcVwmwQIMcRtPbsQtWLABXhQzejna0wHFr8M=</string></dict>
+					<!-- ISRG Root X2 -->
+					<dict><key>SPKI-SHA256-BASE64</key><string>diGVwiVYbubAI3RW4hB9xU8e/CH2GnkuvVFZE8zmgzI=</string></dict>
+					<!-- ISRG Root YE -->
+					<dict><key>SPKI-SHA256-BASE64</key><string>sCkq5UWXjg+7mKu9lMhhYF5bGLsy7VI/UNW3tccdR7w=</string></dict>
+					<!-- ISRG Root YR -->
+					<dict><key>SPKI-SHA256-BASE64</key><string>fk6IOKit1ild5647BH06ujSIq5XbCgqlbYl6ANhhi88=</string></dict>
+				</array>
+			</dict>
+			<key>intwpmconnect.wiredogvpn.com</key>
+			<dict>
+				<key>NSPinnedCAIdentities</key>
+				<array>
+					<!-- GTS Root R1 -->
+					<dict><key>SPKI-SHA256-BASE64</key><string>hxqRlPTu1bMS/0DITB1SSu0vd4u/8l8TjPgfaAp63Gc=</string></dict>
+					<!-- GTS Root R2 -->
+					<dict><key>SPKI-SHA256-BASE64</key><string>Vfd95BwDeSQo+NUYxVEEIlvkOlWY2SalKK1lPhzOx78=</string></dict>
+					<!-- GTS Root R3 -->
+					<dict><key>SPKI-SHA256-BASE64</key><string>QXnt2YHvdHR3tJYmQIr0Paosp6t/nggsEGD4QJZ3Q0g=</string></dict>
+					<!-- GTS Root R4 -->
+					<dict><key>SPKI-SHA256-BASE64</key><string>mEflZT5enoR1FuXLgYYGqnVEoZvmf9c2bVBpiOjYQ0c=</string></dict>
+					<!-- ISRG Root X1 -->
+					<dict><key>SPKI-SHA256-BASE64</key><string>C5+lpZ7tcVwmwQIMcRtPbsQtWLABXhQzejna0wHFr8M=</string></dict>
+					<!-- ISRG Root X2 -->
+					<dict><key>SPKI-SHA256-BASE64</key><string>diGVwiVYbubAI3RW4hB9xU8e/CH2GnkuvVFZE8zmgzI=</string></dict>
+					<!-- ISRG Root YE -->
+					<dict><key>SPKI-SHA256-BASE64</key><string>sCkq5UWXjg+7mKu9lMhhYF5bGLsy7VI/UNW3tccdR7w=</string></dict>
+					<!-- ISRG Root YR -->
+					<dict><key>SPKI-SHA256-BASE64</key><string>fk6IOKit1ild5647BH06ujSIq5XbCgqlbYl6ANhhi88=</string></dict>
+				</array>
+			</dict>
+		</dict>
+	</dict>
+	<key>NSCameraUsageDescription</key>
+	<string>The camera scans QR codes to add people and link devices, takes pictures to send, and shows your video on video calls.</string>
+	<key>NSLocalNetworkUsageDescription</key>
+	<string>Finds your other device nearby to move or link your account. Nothing is sent to anyone else.</string>
+	<key>NSBonjourServices</key>
+	<array>
+		<string>_wpm-move._tcp</string>
+		<string>_wpm-move._udp</string>
+	</array>
+	<key>NSMicrophoneUsageDescription</key>
+	<string>The microphone records voice notes you send and carries your voice on calls.</string>
+	<key>PHPhotoLibraryPreventAutomaticLimitedAccessAlert</key>
+	<true/>
+	<key>NSPhotoLibraryUsageDescription</key>
+	<string>Shows your latest pictures in the attach panel so you can send one in a tap. Nothing leaves your phone until you send it.</string>
+	<key>NSPhotoLibraryAddUsageDescription</key>
+	<string>Lets you save photos and videos from chats to your library.</string>
+	<key>NSFaceIDUsageDescription</key>
+	<string>Face ID locks the app and protects your Recovery Key.</string>
+	<key>UIBackgroundModes</key>
+	<array>
+		<string>voip</string>
+		<string>audio</string>
+	</array>
+	<key>UIAppFonts</key>
+	<array>
+		<string>IosevkaTerm-Extended.ttf</string>
+	</array>
+	<key>UIApplicationSceneManifest</key>
+	<dict>
+		<key>UIApplicationSupportsMultipleScenes</key>
+		<false/>
+	</dict>
+	<key>UILaunchScreen</key>
+	<dict>
+		<key>UIColorName</key>
+		<string>LaunchBackground</string>
+	</dict>
+	<key>UISupportedInterfaceOrientations</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+	</array>
+	<key>UISupportedInterfaceOrientations~ipad</key>
+	<array>
+		<string>UIInterfaceOrientationPortrait</string>
+		<string>UIInterfaceOrientationPortraitUpsideDown</string>
+		<string>UIInterfaceOrientationLandscapeLeft</string>
+		<string>UIInterfaceOrientationLandscapeRight</string>
+	</array>
+	<key>UIUserInterfaceStyle</key>
+	<string>Dark</string>
+	<key>WDPMAPIBaseURL</key>
+	<string>$(WDPM_API_BASE_URL)</string>
+</dict>
+</plist>

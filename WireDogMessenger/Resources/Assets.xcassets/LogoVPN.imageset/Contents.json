@@ -1,0 +1,12 @@
+{
+  "images": [
+    {
+      "filename": "logo-wiredog-vpn.png",
+      "idiom": "universal"
+    }
+  ],
+  "info": {
+    "author": "xcode",
+    "version": 1
+  }
+}

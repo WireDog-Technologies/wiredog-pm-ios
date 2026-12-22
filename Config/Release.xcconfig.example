@@ -1,0 +1,10 @@
+// Release builds. Copy this file to Release.xcconfig. Release.xcconfig is not committed.
+#include "Shared.xcconfig"
+
+// Your server's HTTPS address, for example https:/$()/api.example.com
+// Add certificate pins for it in Config/Info.plist and Config/NotificationService-Info.plist.
+WDPM_API_BASE_URL =
+
+SWIFT_ACTIVE_COMPILATION_CONDITIONS =
+
+#include? "Overrides.local.xcconfig"

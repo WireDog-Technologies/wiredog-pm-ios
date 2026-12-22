@@ -1,0 +1,15 @@
+// Settings common to Debug and Release.
+// Copy this file to Shared.xcconfig and fill it in. Shared.xcconfig is not committed.
+
+// Your Apple developer team ID. Leave empty to build for the Simulator.
+DEVELOPMENT_TEAM =
+// Use an identifier you own. See "Using your own bundle ID" in the README.
+WDPM_BUNDLE_ID = com.example.messenger
+WDPM_DISPLAY_NAME = My Messenger
+MARKETING_VERSION = 1.0
+CURRENT_PROJECT_VERSION = 1
+IPHONEOS_DEPLOYMENT_TARGET = 17.0
+TARGETED_DEVICE_FAMILY = 1,2
+SUPPORTS_MACCATALYST = NO
+SUPPORTS_MAC_DESIGNED_FOR_IPHONE_IPAD = YES
+SWIFT_VERSION = 5.0

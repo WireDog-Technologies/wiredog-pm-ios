@@ -1,0 +1,834 @@
+// !$*UTF8*$!
+{
+	archiveVersion = 1;
+	classes = {
+	};
+	objectVersion = 77;
+	objects = {
+
+/* Begin PBXBuildFile section */
+		35FF4723A0BD7D46CF2C909F /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FF4A51673C2E4A63B509E39D /* Foundation.framework */; };
+		5A0000000000000000000001 /* LibSignalClient in Frameworks */ = {isa = PBXBuildFile; productRef = 5A0000000000000000000003 /* LibSignalClient */; };
+		5A0000000000000000000002 /* LibSignalFfi in Frameworks */ = {isa = PBXBuildFile; productRef = 5A0000000000000000000004 /* LibSignalFfi */; };
+		607539FBC90D11474B383FF7 /* ShareExtension.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 54DFC0A855C1F2F1DE0A2A35 /* ShareExtension.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		753E32FC33AF602C97350499 /* LibSignalFfi in Frameworks */ = {isa = PBXBuildFile; productRef = A5CBCC7E1D28896FA411CFCC /* LibSignalFfi */; };
+		8462CED4C94C948E25B87626 /* Foundation.framework in Frameworks */ = {isa = PBXBuildFile; fileRef = FF4A51673C2E4A63B509E39D /* Foundation.framework */; };
+		AA0000000000000000000085 /* LibSignalClient in Frameworks */ = {isa = PBXBuildFile; productRef = AA0000000000000000000083 /* LibSignalClient */; };
+		AA0000000000000000000086 /* LibSignalFfi in Frameworks */ = {isa = PBXBuildFile; productRef = AA0000000000000000000084 /* LibSignalFfi */; };
+		D6820B16E5DC4098BDBB09E7 /* NotificationService.appex in Embed Foundation Extensions */ = {isa = PBXBuildFile; fileRef = 838981BAA8CC2814B98EBEE2 /* NotificationService.appex */; settings = {ATTRIBUTES = (RemoveHeadersOnCopy, ); }; };
+		DF8842E50CA8654A3A462CE2 /* LibSignalClient in Frameworks */ = {isa = PBXBuildFile; productRef = 40357746165032E42FD6FFBD /* LibSignalClient */; };
+		E08137A90BC755C608D32143 /* LiveKitWebRTC in Frameworks */ = {isa = PBXBuildFile; productRef = F8CA3D832BC2A228AC63EC99 /* LiveKitWebRTC */; };
+/* End PBXBuildFile section */
+
+/* Begin PBXContainerItemProxy section */
+		190C0F0FF4742F141A28D5D0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = 9BF4A5E968D164CEBABA60DB;
+			remoteInfo = NotificationService;
+		};
+		7855FC7A225F3AE1C9EA11B0 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = A8E684BE4366EC1596C6F1D8;
+			remoteInfo = ShareExtension;
+		};
+		AA0000000000000000000060 /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA0000000000000000000030;
+			remoteInfo = WireDogMessenger;
+		};
+		AA000000000000000000009A /* PBXContainerItemProxy */ = {
+			isa = PBXContainerItemProxy;
+			containerPortal = AA0000000000000000000001 /* Project object */;
+			proxyType = 1;
+			remoteGlobalIDString = AA0000000000000000000030;
+			remoteInfo = WireDogMessenger;
+		};
+/* End PBXContainerItemProxy section */
+
+/* Begin PBXCopyFilesBuildPhase section */
+		71950CD83DB58AFEA315B653 /* Embed Foundation Extensions */ = {
+			isa = PBXCopyFilesBuildPhase;
+			buildActionMask = 2147483647;
+			dstPath = "";
+			dstSubfolderSpec = 13;
+			files = (
+				D6820B16E5DC4098BDBB09E7 /* NotificationService.appex in Embed Foundation Extensions */,
+				607539FBC90D11474B383FF7 /* ShareExtension.appex in Embed Foundation Extensions */,
+			);
+			name = "Embed Foundation Extensions";
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXCopyFilesBuildPhase section */
+
+/* Begin PBXFileReference section */
+		54DFC0A855C1F2F1DE0A2A35 /* ShareExtension.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = ShareExtension.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		838981BAA8CC2814B98EBEE2 /* NotificationService.appex */ = {isa = PBXFileReference; explicitFileType = "wrapper.app-extension"; includeInIndex = 0; path = NotificationService.appex; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0000000000000000000010 /* WireDogMessenger.app */ = {isa = PBXFileReference; explicitFileType = wrapper.application; includeInIndex = 0; path = WireDogMessenger.app; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0000000000000000000011 /* WireDogMessengerTests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WireDogMessengerTests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		AA0000000000000000000012 /* Shared.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Shared.xcconfig; sourceTree = "<group>"; };
+		AA0000000000000000000013 /* Debug.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Debug.xcconfig; sourceTree = "<group>"; };
+		AA0000000000000000000014 /* Release.xcconfig */ = {isa = PBXFileReference; lastKnownFileType = text.xcconfig; path = Release.xcconfig; sourceTree = "<group>"; };
+		AA0000000000000000000015 /* Info.plist */ = {isa = PBXFileReference; lastKnownFileType = text.plist.xml; path = Info.plist; sourceTree = "<group>"; };
+		AA0000000000000000000091 /* WireDogMessengerUITests.xctest */ = {isa = PBXFileReference; explicitFileType = wrapper.cfbundle; includeInIndex = 0; path = WireDogMessengerUITests.xctest; sourceTree = BUILT_PRODUCTS_DIR; };
+		FF4A51673C2E4A63B509E39D /* Foundation.framework */ = {isa = PBXFileReference; lastKnownFileType = wrapper.framework; name = Foundation.framework; path = Platforms/iPhoneOS.platform/Developer/SDKs/iPhoneOS26.0.sdk/System/Library/Frameworks/Foundation.framework; sourceTree = DEVELOPER_DIR; };
+/* End PBXFileReference section */
+
+/* Begin PBXFileSystemSynchronizedBuildFileExceptionSet section */
+		ED7CE8B9B1F5F866F55EF42A /* Exceptions for "ShareExtension" folder in "WireDogMessenger" target */ = {
+			isa = PBXFileSystemSynchronizedBuildFileExceptionSet;
+			membershipExceptions = (
+				Assets.xcassets,
+				PrivacyInfo.xcprivacy,
+				ShareScreens.swift,
+				ShareViewController.swift,
+			);
+			target = AA0000000000000000000030 /* WireDogMessenger */;
+		};
+/* End PBXFileSystemSynchronizedBuildFileExceptionSet section */
+
+/* Begin PBXFileSystemSynchronizedRootGroup section */
+		3E0F3BF07E6079A75DFEE444 /* Shared */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = Shared;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000020 /* WireDogMessenger */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WireDogMessenger;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000021 /* WireDogMessengerTests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WireDogMessengerTests;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000092 /* WireDogMessengerUITests */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = WireDogMessengerUITests;
+			sourceTree = "<group>";
+		};
+		B173E11959E5A8BBD5DB4A86 /* ShareExtension */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			exceptions = (
+				ED7CE8B9B1F5F866F55EF42A /* Exceptions for "ShareExtension" folder in "WireDogMessenger" target */,
+			);
+			path = ShareExtension;
+			sourceTree = "<group>";
+		};
+		FB360720ED1856AB0FFC0894 /* NotificationService */ = {
+			isa = PBXFileSystemSynchronizedRootGroup;
+			path = NotificationService;
+			sourceTree = "<group>";
+		};
+/* End PBXFileSystemSynchronizedRootGroup section */
+
+/* Begin PBXFrameworksBuildPhase section */
+		804CE26E0CC000BBA6310EC3 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				35FF4723A0BD7D46CF2C909F /* Foundation.framework in Frameworks */,
+				DF8842E50CA8654A3A462CE2 /* LibSignalClient in Frameworks */,
+				753E32FC33AF602C97350499 /* LibSignalFfi in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000041 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				AA0000000000000000000085 /* LibSignalClient in Frameworks */,
+				AA0000000000000000000086 /* LibSignalFfi in Frameworks */,
+				E08137A90BC755C608D32143 /* LiveKitWebRTC in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000044 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000095 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		EE219BF646B482266B553535 /* Frameworks */ = {
+			isa = PBXFrameworksBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+				5A0000000000000000000001 /* LibSignalClient in Frameworks */,
+				5A0000000000000000000002 /* LibSignalFfi in Frameworks */,
+				8462CED4C94C948E25B87626 /* Foundation.framework in Frameworks */,
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXFrameworksBuildPhase section */
+
+/* Begin PBXGroup section */
+		411FB3FAF28C7DF286C068C6 /* iOS */ = {
+			isa = PBXGroup;
+			children = (
+				FF4A51673C2E4A63B509E39D /* Foundation.framework */,
+			);
+			name = iOS;
+			sourceTree = "<group>";
+		};
+		54998BF562118096DEC5F304 /* Frameworks */ = {
+			isa = PBXGroup;
+			children = (
+				411FB3FAF28C7DF286C068C6 /* iOS */,
+			);
+			name = Frameworks;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000002 = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000020 /* WireDogMessenger */,
+				AA0000000000000000000021 /* WireDogMessengerTests */,
+				AA0000000000000000000092 /* WireDogMessengerUITests */,
+				AA0000000000000000000003 /* Config */,
+				AA0000000000000000000004 /* Products */,
+				3E0F3BF07E6079A75DFEE444 /* Shared */,
+				FB360720ED1856AB0FFC0894 /* NotificationService */,
+				54998BF562118096DEC5F304 /* Frameworks */,
+				B173E11959E5A8BBD5DB4A86 /* ShareExtension */,
+			);
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000003 /* Config */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000012 /* Shared.xcconfig */,
+				AA0000000000000000000013 /* Debug.xcconfig */,
+				AA0000000000000000000014 /* Release.xcconfig */,
+				AA0000000000000000000015 /* Info.plist */,
+			);
+			path = Config;
+			sourceTree = "<group>";
+		};
+		AA0000000000000000000004 /* Products */ = {
+			isa = PBXGroup;
+			children = (
+				AA0000000000000000000010 /* WireDogMessenger.app */,
+				AA0000000000000000000011 /* WireDogMessengerTests.xctest */,
+				AA0000000000000000000091 /* WireDogMessengerUITests.xctest */,
+				838981BAA8CC2814B98EBEE2 /* NotificationService.appex */,
+				54DFC0A855C1F2F1DE0A2A35 /* ShareExtension.appex */,
+			);
+			name = Products;
+			sourceTree = "<group>";
+		};
+/* End PBXGroup section */
+
+/* Begin PBXNativeTarget section */
+		9BF4A5E968D164CEBABA60DB /* NotificationService */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 2605DABC607DECA15E036683 /* Build configuration list for PBXNativeTarget "NotificationService" */;
+			buildPhases = (
+				3DB3322878EB68866915B011 /* Sources */,
+				804CE26E0CC000BBA6310EC3 /* Frameworks */,
+				C29303E9BF190A6333CEF3DB /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3E0F3BF07E6079A75DFEE444 /* Shared */,
+				FB360720ED1856AB0FFC0894 /* NotificationService */,
+			);
+			name = NotificationService;
+			packageProductDependencies = (
+				40357746165032E42FD6FFBD /* LibSignalClient */,
+				A5CBCC7E1D28896FA411CFCC /* LibSignalFfi */,
+			);
+			productName = NotificationService;
+			productReference = 838981BAA8CC2814B98EBEE2 /* NotificationService.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		A8E684BE4366EC1596C6F1D8 /* ShareExtension */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = 378206D8A3E48C7F90B84A4C /* Build configuration list for PBXNativeTarget "ShareExtension" */;
+			buildPhases = (
+				01F68E8C72A8CB274F7DCB1D /* Sources */,
+				EE219BF646B482266B553535 /* Frameworks */,
+				6A311C04D664BA8FF7672840 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+			);
+			fileSystemSynchronizedGroups = (
+				3E0F3BF07E6079A75DFEE444 /* Shared */,
+				B173E11959E5A8BBD5DB4A86 /* ShareExtension */,
+			);
+			name = ShareExtension;
+			packageProductDependencies = (
+				5A0000000000000000000003 /* LibSignalClient */,
+				5A0000000000000000000004 /* LibSignalFfi */,
+			);
+			productName = ShareExtension;
+			productReference = 54DFC0A855C1F2F1DE0A2A35 /* ShareExtension.appex */;
+			productType = "com.apple.product-type.app-extension";
+		};
+		AA0000000000000000000030 /* WireDogMessenger */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA0000000000000000000052 /* Build configuration list for PBXNativeTarget "WireDogMessenger" */;
+			buildPhases = (
+				AA0000000000000000000040 /* Sources */,
+				AA0000000000000000000041 /* Frameworks */,
+				AA0000000000000000000042 /* Resources */,
+				71950CD83DB58AFEA315B653 /* Embed Foundation Extensions */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				24D39C6E56E109200027B85B /* PBXTargetDependency */,
+				496573624A6A2967F717F942 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				3E0F3BF07E6079A75DFEE444 /* Shared */,
+				AA0000000000000000000020 /* WireDogMessenger */,
+				B173E11959E5A8BBD5DB4A86 /* ShareExtension */,
+			);
+			name = WireDogMessenger;
+			packageProductDependencies = (
+				AA0000000000000000000083 /* LibSignalClient */,
+				AA0000000000000000000084 /* LibSignalFfi */,
+				F8CA3D832BC2A228AC63EC99 /* LiveKitWebRTC */,
+			);
+			productName = WireDogMessenger;
+			productReference = AA0000000000000000000010 /* WireDogMessenger.app */;
+			productType = "com.apple.product-type.application";
+		};
+		AA0000000000000000000031 /* WireDogMessengerTests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA0000000000000000000053 /* Build configuration list for PBXNativeTarget "WireDogMessengerTests" */;
+			buildPhases = (
+				AA0000000000000000000043 /* Sources */,
+				AA0000000000000000000044 /* Frameworks */,
+				AA0000000000000000000045 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA0000000000000000000061 /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AA0000000000000000000021 /* WireDogMessengerTests */,
+			);
+			name = WireDogMessengerTests;
+			productName = WireDogMessengerTests;
+			productReference = AA0000000000000000000011 /* WireDogMessengerTests.xctest */;
+			productType = "com.apple.product-type.bundle.unit-test";
+		};
+		AA0000000000000000000093 /* WireDogMessengerUITests */ = {
+			isa = PBXNativeTarget;
+			buildConfigurationList = AA0000000000000000000097 /* Build configuration list for PBXNativeTarget "WireDogMessengerUITests" */;
+			buildPhases = (
+				AA0000000000000000000094 /* Sources */,
+				AA0000000000000000000095 /* Frameworks */,
+				AA0000000000000000000096 /* Resources */,
+			);
+			buildRules = (
+			);
+			dependencies = (
+				AA000000000000000000009B /* PBXTargetDependency */,
+			);
+			fileSystemSynchronizedGroups = (
+				AA0000000000000000000092 /* WireDogMessengerUITests */,
+			);
+			name = WireDogMessengerUITests;
+			productName = WireDogMessengerUITests;
+			productReference = AA0000000000000000000091 /* WireDogMessengerUITests.xctest */;
+			productType = "com.apple.product-type.bundle.ui-testing";
+		};
+/* End PBXNativeTarget section */
+
+/* Begin PBXProject section */
+		AA0000000000000000000001 /* Project object */ = {
+			isa = PBXProject;
+			attributes = {
+				BuildIndependentTargetsInParallel = 1;
+				LastSwiftUpdateCheck = 1600;
+				LastUpgradeCheck = 1600;
+			};
+			buildConfigurationList = AA0000000000000000000051 /* Build configuration list for PBXProject "WireDogMessenger" */;
+			developmentRegion = en;
+			hasScannedForEncodings = 0;
+			knownRegions = (
+				en,
+				Base,
+			);
+			mainGroup = AA0000000000000000000002;
+			minimizedProjectReferenceProxies = 1;
+			packageReferences = (
+				AA0000000000000000000081 /* XCRemoteSwiftPackageReference "libsignal" */,
+				AA0000000000000000000082 /* XCLocalSwiftPackageReference "Vendor/LibSignalFfi" */,
+				B53896E09803911527256A86 /* XCRemoteSwiftPackageReference "webrtc-xcframework" */,
+			);
+			preferredProjectObjectVersion = 77;
+			productRefGroup = AA0000000000000000000004 /* Products */;
+			projectDirPath = "";
+			projectRoot = "";
+			targets = (
+				AA0000000000000000000030 /* WireDogMessenger */,
+				AA0000000000000000000031 /* WireDogMessengerTests */,
+				AA0000000000000000000093 /* WireDogMessengerUITests */,
+				9BF4A5E968D164CEBABA60DB /* NotificationService */,
+				A8E684BE4366EC1596C6F1D8 /* ShareExtension */,
+			);
+		};
+/* End PBXProject section */
+
+/* Begin PBXResourcesBuildPhase section */
+		6A311C04D664BA8FF7672840 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000042 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000045 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000096 /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		C29303E9BF190A6333CEF3DB /* Resources */ = {
+			isa = PBXResourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXResourcesBuildPhase section */
+
+/* Begin PBXSourcesBuildPhase section */
+		01F68E8C72A8CB274F7DCB1D /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		3DB3322878EB68866915B011 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000040 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000043 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+		AA0000000000000000000094 /* Sources */ = {
+			isa = PBXSourcesBuildPhase;
+			buildActionMask = 2147483647;
+			files = (
+			);
+			runOnlyForDeploymentPostprocessing = 0;
+		};
+/* End PBXSourcesBuildPhase section */
+
+/* Begin PBXTargetDependency section */
+		24D39C6E56E109200027B85B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = NotificationService;
+			target = 9BF4A5E968D164CEBABA60DB /* NotificationService */;
+			targetProxy = 190C0F0FF4742F141A28D5D0 /* PBXContainerItemProxy */;
+		};
+		496573624A6A2967F717F942 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			name = ShareExtension;
+			target = A8E684BE4366EC1596C6F1D8 /* ShareExtension */;
+			targetProxy = 7855FC7A225F3AE1C9EA11B0 /* PBXContainerItemProxy */;
+		};
+		AA0000000000000000000061 /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA0000000000000000000030 /* WireDogMessenger */;
+			targetProxy = AA0000000000000000000060 /* PBXContainerItemProxy */;
+		};
+		AA000000000000000000009B /* PBXTargetDependency */ = {
+			isa = PBXTargetDependency;
+			target = AA0000000000000000000030 /* WireDogMessenger */;
+			targetProxy = AA000000000000000000009A /* PBXContainerItemProxy */;
+		};
+/* End PBXTargetDependency section */
+
+/* Begin XCBuildConfiguration section */
+		0158C57CB5D3D3A4763A2C4D /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = NotificationService/NotificationService.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/NotificationService-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(WDPM_BUNDLE_ID).notification-service";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		0B856BA4CBA82A4B25716483 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = ShareExtension/ShareExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/ShareExtension-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(WDPM_BUNDLE_ID).share";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		9357501655BE0B30E1F15037 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = NotificationService/NotificationService.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/NotificationService-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(WDPM_BUNDLE_ID).notification-service";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000070 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AA0000000000000000000013 /* Debug.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = dwarf;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_TESTABILITY = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				GCC_OPTIMIZATION_LEVEL = 0;
+				ONLY_ACTIVE_ARCH = YES;
+				SDKROOT = iphoneos;
+				SWIFT_OPTIMIZATION_LEVEL = "-Onone";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000071 /* Release */ = {
+			isa = XCBuildConfiguration;
+			baseConfigurationReference = AA0000000000000000000014 /* Release.xcconfig */;
+			buildSettings = {
+				ALWAYS_SEARCH_USER_PATHS = NO;
+				CLANG_ENABLE_MODULES = YES;
+				CLANG_ENABLE_OBJC_ARC = YES;
+				COPY_PHASE_STRIP = NO;
+				DEBUG_INFORMATION_FORMAT = "dwarf-with-dsym";
+				ENABLE_NS_ASSERTIONS = NO;
+				ENABLE_STRICT_OBJC_MSGSEND = YES;
+				ENABLE_USER_SCRIPT_SANDBOXING = YES;
+				SDKROOT = iphoneos;
+				SWIFT_COMPILATION_MODE = wholemodule;
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+		AA0000000000000000000072 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "AppIconClassic AppIconNavy AppIconOutline";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = WireDogMessenger/WireDogMessenger.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 6;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(WDPM_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000073 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				ASSETCATALOG_COMPILER_ALTERNATE_APPICON_NAMES = "AppIconClassic AppIconNavy AppIconOutline";
+				ASSETCATALOG_COMPILER_APPICON_NAME = AppIcon;
+				CODE_SIGN_ENTITLEMENTS = WireDogMessenger/WireDogMessenger.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				CURRENT_PROJECT_VERSION = 6;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = Config/Info.plist;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(WDPM_BUNDLE_ID)";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+			};
+			name = Release;
+		};
+		AA0000000000000000000074 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(WDPM_BUNDLE_ID).tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WireDogMessenger.app/WireDogMessenger";
+			};
+			name = Debug;
+		};
+		AA0000000000000000000075 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				BUNDLE_LOADER = "$(TEST_HOST)";
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(WDPM_BUNDLE_ID).tests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_HOST = "$(BUILT_PRODUCTS_DIR)/WireDogMessenger.app/WireDogMessenger";
+			};
+			name = Release;
+		};
+		AA0000000000000000000098 /* Debug */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(WDPM_BUNDLE_ID).uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = WireDogMessenger;
+			};
+			name = Debug;
+		};
+		AA0000000000000000000099 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = YES;
+				PRODUCT_BUNDLE_IDENTIFIER = "$(WDPM_BUNDLE_ID).uitests";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				TEST_TARGET_NAME = WireDogMessenger;
+			};
+			name = Release;
+		};
+		C12BA44F3DCFA46EBA483766 /* Release */ = {
+			isa = XCBuildConfiguration;
+			buildSettings = {
+				CLANG_ENABLE_OBJC_WEAK = NO;
+				CODE_SIGN_ENTITLEMENTS = ShareExtension/ShareExtension.entitlements;
+				CODE_SIGN_STYLE = Automatic;
+				GENERATE_INFOPLIST_FILE = NO;
+				INFOPLIST_FILE = "Config/ShareExtension-Info.plist";
+				IPHONEOS_DEPLOYMENT_TARGET = 17.0;
+				LD_RUNPATH_SEARCH_PATHS = (
+					"$(inherited)",
+					"@executable_path/Frameworks",
+					"@executable_path/../../Frameworks",
+				);
+				PRODUCT_BUNDLE_IDENTIFIER = "$(WDPM_BUNDLE_ID).share";
+				PRODUCT_NAME = "$(TARGET_NAME)";
+				SDKROOT = iphoneos;
+				SKIP_INSTALL = YES;
+				SWIFT_VERSION = 5.0;
+				TARGETED_DEVICE_FAMILY = "1,2";
+				VALIDATE_PRODUCT = YES;
+			};
+			name = Release;
+		};
+/* End XCBuildConfiguration section */
+
+/* Begin XCConfigurationList section */
+		2605DABC607DECA15E036683 /* Build configuration list for PBXNativeTarget "NotificationService" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				0158C57CB5D3D3A4763A2C4D /* Release */,
+				9357501655BE0B30E1F15037 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		378206D8A3E48C7F90B84A4C /* Build configuration list for PBXNativeTarget "ShareExtension" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				C12BA44F3DCFA46EBA483766 /* Release */,
+				0B856BA4CBA82A4B25716483 /* Debug */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA0000000000000000000051 /* Build configuration list for PBXProject "WireDogMessenger" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000070 /* Debug */,
+				AA0000000000000000000071 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA0000000000000000000052 /* Build configuration list for PBXNativeTarget "WireDogMessenger" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000072 /* Debug */,
+				AA0000000000000000000073 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA0000000000000000000053 /* Build configuration list for PBXNativeTarget "WireDogMessengerTests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000074 /* Debug */,
+				AA0000000000000000000075 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+		AA0000000000000000000097 /* Build configuration list for PBXNativeTarget "WireDogMessengerUITests" */ = {
+			isa = XCConfigurationList;
+			buildConfigurations = (
+				AA0000000000000000000098 /* Debug */,
+				AA0000000000000000000099 /* Release */,
+			);
+			defaultConfigurationIsVisible = 0;
+			defaultConfigurationName = Release;
+		};
+/* End XCConfigurationList section */
+
+/* Begin XCLocalSwiftPackageReference section */
+		AA0000000000000000000082 /* XCLocalSwiftPackageReference "Vendor/LibSignalFfi" */ = {
+			isa = XCLocalSwiftPackageReference;
+			relativePath = Vendor/LibSignalFfi;
+		};
+/* End XCLocalSwiftPackageReference section */
+
+/* Begin XCRemoteSwiftPackageReference section */
+		AA0000000000000000000081 /* XCRemoteSwiftPackageReference "libsignal" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/signalapp/libsignal";
+			requirement = {
+				kind = exactVersion;
+				version = 0.109.1;
+			};
+		};
+		B53896E09803911527256A86 /* XCRemoteSwiftPackageReference "webrtc-xcframework" */ = {
+			isa = XCRemoteSwiftPackageReference;
+			repositoryURL = "https://github.com/livekit/webrtc-xcframework";
+			requirement = {
+				kind = exactVersion;
+				version = 150.7871.10;
+			};
+		};
+/* End XCRemoteSwiftPackageReference section */
+
+/* Begin XCSwiftPackageProductDependency section */
+		40357746165032E42FD6FFBD /* LibSignalClient */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA0000000000000000000081 /* XCRemoteSwiftPackageReference "libsignal" */;
+			productName = LibSignalClient;
+		};
+		5A0000000000000000000003 /* LibSignalClient */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA0000000000000000000081 /* XCRemoteSwiftPackageReference "libsignal" */;
+			productName = LibSignalClient;
+		};
+		5A0000000000000000000004 /* LibSignalFfi */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LibSignalFfi;
+		};
+		A5CBCC7E1D28896FA411CFCC /* LibSignalFfi */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LibSignalFfi;
+		};
+		AA0000000000000000000083 /* LibSignalClient */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = AA0000000000000000000081 /* XCRemoteSwiftPackageReference "libsignal" */;
+			productName = LibSignalClient;
+		};
+		AA0000000000000000000084 /* LibSignalFfi */ = {
+			isa = XCSwiftPackageProductDependency;
+			productName = LibSignalFfi;
+		};
+		F8CA3D832BC2A228AC63EC99 /* LiveKitWebRTC */ = {
+			isa = XCSwiftPackageProductDependency;
+			package = B53896E09803911527256A86 /* XCRemoteSwiftPackageReference "webrtc-xcframework" */;
+			productName = LiveKitWebRTC;
+		};
+/* End XCSwiftPackageProductDependency section */
+	};
+	rootObject = AA0000000000000000000001 /* Project object */;
+}

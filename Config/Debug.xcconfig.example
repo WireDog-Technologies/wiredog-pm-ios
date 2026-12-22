@@ -1,0 +1,10 @@
+// Debug builds. Copy this file to Debug.xcconfig. Debug.xcconfig is not committed.
+#include "Shared.xcconfig"
+
+// The server to talk to. "$()" stops "//" from being read as a comment.
+WDPM_API_BASE_URL = http:/$()/localhost:3000
+
+// DEMO_DATA turns on sample content and the screen gallery, which need no server.
+SWIFT_ACTIVE_COMPILATION_CONDITIONS = DEBUG DEMO_DATA
+
+#include? "Overrides.local.xcconfig"

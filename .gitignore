@@ -1,0 +1,59 @@
+# Local notes
+.claude/
+CLAUDE.md
+tasks/
+todo.md
+
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# Xcode
+build/
+DerivedData/
+xcuserdata/
+*.xcuserstate
+*.xccheckout
+*.moved-aside
+*.xcscmblueprint
+*.hmap
+*.ipa
+*.app.dSYM.zip
+*.dSYM
+*.xcarchive
+*.xcresult
+
+# Swift Package Manager (Package.resolved IS committed, to pin dependencies)
+.build/
+.swiftpm/
+
+# Build configuration (kept locally, never committed). Copy the .example files in Config/.
+*.xcconfig
+
+# Signing and secrets
+*.p8
+*.p12
+*.pem
+*.key
+*.cer
+*.mobileprovision
+*.provisionprofile
+*.keychain
+.env
+.env.*
+
+# Editor and temporary files
+.idea/
+.vscode/
+*.swp
+*.swo
+*.tmp
+*.log
+Thumbs.db
+
+# Local build settings
+Config/Overrides.local.xcconfig
+
+# Xcode clang module cache (build output)
+-Xcc/
